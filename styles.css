@@ -21,3 +21,12 @@
 .privacy-notice button:hover{background:var(--sand)}
 .privacy-notice button:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
 @media(max-width:760px){.privacy-notice{left:12px;bottom:calc(80px + env(safe-area-inset-bottom));width:calc(100% - 24px);max-width:430px;padding:11px 13px;gap:12px}}
+
+.service-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.rate-table .group-title{padding:20px 0 8px;color:var(--rust);font-weight:600;max-width:none;text-align:left}
+.rate-table tbody tr:not(:first-child) th,.rate-table tbody td{padding-block:10px}
+@media(max-width:760px) and (max-height:680px){.hero .actions{display:none}.privacy-notice{font-size:11px;padding:7px 10px;bottom:calc(71px + env(safe-area-inset-bottom))}}
+/* Order terms */
+.order-terms{margin:22px 0 16px;padding:16px 18px;background:#efe5d7;border-radius:7px;color:var(--ink);font-size:15px;line-height:1.55}
+.order-terms strong{display:block;color:var(--rust)}
+.order-terms p,.contact-layout .order-terms p{margin:7px 0 0;font-size:14px;line-height:1.6;color:#62554a}
